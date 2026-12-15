@@ -4,19 +4,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Riddhi Bhagwat</title>
-  <meta name="description" content="Riddhi Bhagwat: systems-oriented researcher working on learning dynamics in large-scale AI systems: RL and post-training, adaptation, behavioral consistency, evaluation, and the ML infrastructure that makes large-scale experimentation possible. MIT CSAIL; ML Infrastructure at Databricks; multilingual RLHF with Hugging Face.">
-  <meta name="keywords" content="learning dynamics, reinforcement learning, post-training, RLHF, ML infrastructure, distributed training, model evaluation, foundation models, agents, interpretability, alignment, MIT CSAIL, machine learning research">
+  <meta name="description" content="Riddhi Bhagwat: researcher at MIT CSAIL working on reinforcement learning and post-training for language models, reward hacking, and model self-knowledge. Previously ML infrastructure at Databricks; incoming intern at Modal.">
+  <meta name="keywords" content="reinforcement learning, post-training, reward hacking, RLHF, ML infrastructure, distributed training, model evaluation, foundation models, agents, interpretability, alignment, MIT CSAIL, machine learning research">
   <meta name="author" content="Riddhi Bhagwat">
 
   <!-- ── Open Graph / Twitter Card (clean link previews) ── -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Riddhi Bhagwat">
-  <meta property="og:description" content="Systems-oriented researcher working on learning dynamics in large-scale AI systems: RL and post-training, adaptation, behavioral consistency, evaluation, and the infrastructure to study them at scale.">
+  <meta property="og:description" content="Researcher at MIT CSAIL working on reinforcement learning and post-training for language models, reward hacking, and model self-knowledge.">
   <meta property="og:image" content="https://riddhibhagwat.github.io/images/headshot_felicis.jpg">
   <meta property="og:url" content="https://riddhibhagwat.github.io/">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Riddhi Bhagwat">
-  <meta name="twitter:description" content="Systems-oriented researcher working on learning dynamics in large-scale AI systems: RL and post-training, adaptation, behavioral consistency, evaluation, and the infrastructure to study them at scale.">
+  <meta name="twitter:description" content="Researcher at MIT CSAIL working on reinforcement learning and post-training for language models, reward hacking, and model self-knowledge.">
   <meta name="twitter:image" content="https://riddhibhagwat.github.io/images/headshot_felicis.jpg">
   <meta name="twitter:site" content="@riddhibhagwat">
   <meta name="twitter:creator" content="@riddhibhagwat">
@@ -67,28 +67,36 @@
       <img src="images/headshot_felicis.jpg" class="profile-photo" alt="Headshot of Riddhi Bhagwat">
       <div class="bio-text">
         <p>
-          Hi there! I&rsquo;m an undergrad at MIT studying CS (BS/MEng) and minoring in Brain &amp;
+          Hi there! I&rsquo;m a student at MIT studying CS (BS/MEng) with a minor in Brain &amp;
           Cognitive Sciences. I&rsquo;m especially interested in how foundation models learn from
-          interaction, adapt to new information, and remain reliable over time. My recent
-          work has focused on reinforcement learning and post-training for language models, inspired
-          by questions around interpretability and evaluation.
+          interaction, adapt to new information, and remain reliable over time.
         </p>
         <p>
-          Currently, I build ML infrastructure at
-          <a href="https://www.databricks.com" target="_blank" rel="noopener noreferrer">Databricks</a>
-          and research language models at
+          Currently, I&rsquo;m a researcher at
           <a href="https://www.csail.mit.edu/" target="_blank" rel="noopener noreferrer">MIT CSAIL</a>
           in the
           <a href="https://lingo.csail.mit.edu/" target="_blank" rel="noopener noreferrer">Language &amp; Intelligence Group</a>
           with Prof.
           <a href="https://www.mit.edu/~jda/" target="_blank" rel="noopener noreferrer">Jacob Andreas</a>.
-          Previously, I interned at
+          My research focuses on reinforcement learning for language models, particularly on
+          preventing reward hacking and improving model decision making. I&rsquo;m also interested in
+          helping models better understand themselves, so they can estimate their own effort more
+          reliably and learn more honest behavior.
+        </p>
+        <p>
+          In January, I&rsquo;ll be interning on the training team at
+          <a href="https://modal.com" target="_blank" rel="noopener noreferrer">Modal</a>,
+          after spending this past summer building ML infrastructure at
+          <a href="https://www.databricks.com" target="_blank" rel="noopener noreferrer">Databricks</a>.
+          Before that, I was a research intern at
           <a href="https://letta.com" target="_blank" rel="noopener noreferrer">Letta</a>
-          on the research team, where I worked on memory management for AI agents, and collaborated
-          with
+          working on memory management for AI agents, and I collaborated with
           <a href="https://huggingface.co/blog/borgr/feel" target="_blank" rel="noopener noreferrer">Hugging Face</a>
-          on multilingual RLHF. I have also served as a TA for MIT&rsquo;s
-          <a href="https://deeplearning6-7960.github.io/" target="_blank" rel="noopener noreferrer">graduate-level Deep Learning course</a>.
+          on multilingual RLHF. I also love teaching, and this spring I&rsquo;ll be a TA for MIT&rsquo;s
+          <a href="https://mit-6861.github.io/" target="_blank" rel="noopener noreferrer">graduate-level Natural Language Processing course</a>
+          after TAing
+          <a href="https://deeplearning6-7960.github.io/" target="_blank" rel="noopener noreferrer">Deep Learning</a>
+          last fall.
         </p>
         <p>
           In my free time, you can find me dancing, taking pictures, or on the search for the best matcha in the city.
@@ -149,6 +157,44 @@
   <section id="experience">
     <h2 class="section-label">Experience</h2>
 
+    <!-- MIT CSAIL (incl. Hugging Face / FeeL collaboration) -->
+    <div class="project-row">
+      <div class="project-info">
+        <p class="project-title-line">MIT CSAIL</p>
+        <span class="role-tag">Researcher · Language &amp; Intelligence Group · advised by Prof. Jacob Andreas · Fall 2024&ndash;present</span>
+        <p class="project-desc">
+          Studying reinforcement learning and post-training for language models, with a focus on
+          preventing reward hacking. I&rsquo;m also exploring how a model&rsquo;s understanding of
+          itself can make its estimates better calibrated and its learned behavior more reliable. Earlier first-author work
+          (<a href="#publications">LLM Hypnosis</a>) exposes a vulnerability in RLHF preference-tuning,
+          where unprivileged adversaries can systematically push aligned models to act against their
+          stated preferences. I also co-built
+          <a href="#projects">FeeL</a>, a multilingual RLHF feedback platform developed with the Hugging Face team.
+        </p>
+        <div class="project-tags-line">
+          <span>Reinforcement Learning</span>
+          <span>Reward Hacking</span>
+          <span>Interpretability</span>
+          <span>RLHF</span>
+          <span>Multilingual</span>
+          <span>Alignment</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal -->
+    <div class="project-row">
+      <div class="project-info">
+        <p class="project-title-line">Modal</p>
+        <span class="role-tag">Incoming Member of Technical Staff Intern · January 2027</span>
+        <p class="project-desc">Training</p>
+        <div class="project-tags-line">
+          <span>Post-Training</span>
+          <span>RL Infrastructure</span>
+        </div>
+      </div>
+    </div>
+
     <!-- Databricks -->
     <div class="project-row">
       <div class="project-info">
@@ -160,31 +206,6 @@
           <span>Large-Scale Training</span>
           <span>Inference Systems</span>
           <span>Reliability</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- MIT CSAIL (incl. Hugging Face / FeeL collaboration) -->
-    <div class="project-row">
-      <div class="project-info">
-        <p class="project-title-line">MIT CSAIL</p>
-        <span class="role-tag">Researcher · Language &amp; Intelligence Group · advised by Prof. Jacob Andreas · Fall 2024&ndash;present</span>
-        <p class="project-desc">
-          Studying interpretability and reinforcement learning in language models: how internal
-          representations and reward signals relate to self-consistency, and how understanding model
-          internals enables more reliable post-training. First-author work
-          (<a href="#publications">LLM Hypnosis</a>) exposes a vulnerability in RLHF preference-tuning,
-          where unprivileged adversaries can systematically push aligned models to act against their
-          stated preferences. I also co-built
-          <a href="#projects">FeeL</a>, a multilingual RLHF feedback platform developed in direct
-          collaboration with the Hugging Face team.
-        </p>
-        <div class="project-tags-line">
-          <span>Interpretability</span>
-          <span>Reinforcement Learning</span>
-          <span>RLHF</span>
-          <span>Multilingual</span>
-          <span>Alignment</span>
         </div>
       </div>
     </div>
@@ -210,14 +231,16 @@
     <div class="project-row">
       <div class="project-info">
         <p class="project-title-line">Teaching Assistant</p>
-        <span class="role-tag">6.7960 Deep Learning (Graduate), MIT · Fall 2025&ndash;present</span>
+        <span class="role-tag">6.8610 Natural Language Processing (Graduate), MIT · Spring 2027</span>
+        <span class="role-tag">6.7960 Deep Learning (Graduate), MIT · Fall 2025</span>
         <p class="project-desc">
-          TA for MIT&rsquo;s graduate Deep Learning course, supporting students across optimization,
-          architectures, and training dynamics through office hours, problem sessions, and project
-          mentorship.
+          Teaching assistant for MIT&rsquo;s graduate courses in deep learning and natural language
+          processing, helping students build intuition for how modern models are trained and
+          evaluated through office hours, problem sessions, and mentorship on final projects.
         </p>
         <div class="project-tags-line">
           <span>Deep Learning</span>
+          <span>NLP</span>
           <span>Mentorship</span>
         </div>
       </div>
